@@ -107,3 +107,5 @@ All bundled datasets in `public/data/` are sourced from publicly available data 
 Copyright 2026 Peta Bencana Mandala contributors.
 
 Licensed under the [Apache License, Version 2.0](LICENSE).
+
+<!-- pr-gate smoke test -->
